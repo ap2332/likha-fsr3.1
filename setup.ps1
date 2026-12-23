@@ -29,5 +29,5 @@ foreach($key in $modules.Keys){
 $exe='godot.windows.editor.x86_64.exe'
 Get-VerifiedFile "https://github.com/shirofuji/godot_RT_WIP/releases/download/v4.8.likha-2026.07.18/$exe" "$dir/$exe" 27EDAFDBE70DA31B4594BA212E7F978A55A8A57DB94E1E6FDEEE2F5DA52D3E8E
 if(!$FromSource){
-    Get-VerifiedFile 'https://github.com/ap2332/likha-fsr3.1/releases/download/v0.1.0/likha-fsr.dll' "$PSScriptRoot/addons/likha/likha-fsr.dll" AE3B977BCE3BFC7D8B60689A1AB6431ADE9B80A1597B48E53E5DC057A62DC56C
+    Get-VerifiedFile 'https://github.com/ap2332/likha-fsr3.1/releases/download/v0.1.1/likha-fsr.dll' "$PSScriptRoot/addons/likha/likha-fsr.dll" AE3B977BCE3BFC7D8B60689A1AB6431ADE9B80A1597B48E53E5DC057A62DC56C
 }

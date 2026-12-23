@@ -13,7 +13,7 @@ if($SR -or $FG){
     $name='VK_LAYER_LIKHA_fsr'
     $lib=(Resolve-Path "$PSScriptRoot/addons/likha/likha-fsr.dll").Path
     $layer=@{name=$name;description='Likha FSR 3.1';type='GLOBAL';api_version='1.4.328';implementation_version='1';library_path=$lib.Replace("\","/")}
-    $manifest=@{file_format_version='1.1.0';layer=$layer}|ConvertTo-Json
+    $manifest=[ordered]@{file_format_version='1.1.0';layers=@($layer)}|ConvertTo-Json
     [IO.File]::WriteAllText("$dir/layer.json",$manifest)
     $vars['VK_ADD_LAYER_PATH']=$dir
     $vars['VK_INSTANCE_LAYERS']=$name

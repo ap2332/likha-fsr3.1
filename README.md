@@ -6,7 +6,7 @@ Experimental Windows x64 Vulkan patch for [Godot Likha 4.8](https://github.com/s
 
 ## Run the lab
 
-Use PowerShell 7 and curl.exe on Windows with a Vulkan GPU. Extract the [release](https://github.com/ap2332/likha-fsr3.1/releases/tag/v0.1.0) source archive and open its root. Setup downloads the pinned Likha editor, AMD binaries, notices and patch DLL, verifying SHA-256. No system layer registration is required.
+Use PowerShell 7 and curl.exe on Windows with a Vulkan GPU. Extract the [release](https://github.com/ap2332/likha-fsr3.1/releases/tag/v0.1.1) source archive and open its root. Setup downloads the pinned Likha editor, AMD binaries, notices and patch DLL, verifying SHA-256. No system layer registration is required.
 
 Run setup once, then choose **one** launch command. The four lines select native, upscaling, frame generation or both. Press Esc to exit. Restart to change modes.
 
