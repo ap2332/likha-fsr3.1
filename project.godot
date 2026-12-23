@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="Likha FSR 3.1 Lab"
+run/main_scene="res://Lab.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=false
+window/vsync/vsync_mode=0
+[rendering]
+environment/defaults/default_clear_color=Color(0.012,0.022,0.04,1)

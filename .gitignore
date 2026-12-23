@@ -1,0 +1,7 @@
+/runtime/
+.godot/
+*.uid
+*.dll
+*.exe
+*.log
+*.zip
