@@ -1,4 +1,6 @@
-# Likha FSR 3.1 · Bahasa Indonesia
+# ![2332's Likha FSR 3.1](assets/2332s-likha-fsr3-1.svg)
+
+**Bahasa Indonesia**
 
 [English](../README.md) · Windows x64 · Vulkan Forward+ · SDR · PowerShell 7
 
