@@ -2,9 +2,9 @@
 
 [English](../README.md) · Windows x64 · Vulkan Forward+ · SDR · PowerShell 7
 
-Patch Vulkan eksperimental untuk Likha. Peningkatan resolusi FSR 3.1 dan pembuatan bingkai dapat dipilih terpisah tanpa mengompilasi ulang mesin.
+Ini adalah patch Vulkan eksperimental untuk Likha. Peningkatan resolusi FSR 3.1 dan pembuatan bingkai dapat diaktifkan secara terpisah. Mesin tidak perlu dikompilasi ulang.
 
-Buka PowerShell di direktori utama, pasang lalu pilih satu mode. Urutannya asli, peningkatan resolusi, pembuatan bingkai, dan keduanya. Esc untuk keluar.
+Buka PowerShell di direktori utama proyek. Jalankan pemasangan. Pilih satu mode saja: asli, peningkatan resolusi, pembuatan bingkai, atau keduanya. Tekan Esc untuk keluar.
 
 ```powershell
 .\setup.ps1

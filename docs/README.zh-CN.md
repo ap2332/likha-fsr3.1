@@ -2,9 +2,9 @@
 
 [English](../README.md) · Windows x64 · Vulkan Forward+ · SDR · PowerShell 7
 
-Likha 实验性 Vulkan 补丁。FSR 3.1 超分辨率与帧生成可独立启用，无需重新编译引擎。
+这是适用于 Likha 的实验性 Vulkan 补丁。FSR 3.1 超分辨率与帧生成可独立启用。无需重新编译引擎。
 
-在项目根目录打开 PowerShell，安装后选择一种启动方式。依次为原生、超分、帧生成、两者同时开启。按 Esc 退出。
+在项目根目录打开 PowerShell。执行安装。只选择一种启动方式，依次为原生、超分辨率、帧生成、同时启用两项功能。按 Esc 退出。
 
 ```powershell
 .\setup.ps1

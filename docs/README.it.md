@@ -2,9 +2,9 @@
 
 [English](../README.md) · Windows x64 · Vulkan Forward+ · SDR · PowerShell 7
 
-Patch Vulkan sperimentale per Likha. Upscaling FSR 3.1 e generazione dei fotogrammi sono indipendenti e non richiedono la ricompilazione del motore.
+Questa patch Vulkan sperimentale per Likha permette di attivare separatamente l'upscaling FSR 3.1 e la generazione dei fotogrammi. Non occorre ricompilare il motore.
 
-Da PowerShell nella radice installa e scegli una modalità. In ordine, nativa, upscaling, generazione o entrambe. Esc per uscire.
+Apri PowerShell nella directory principale. Esegui l'installazione. Scegli una sola modalità: nativa, upscaling, generazione dei fotogrammi o entrambe. Premi Esc per uscire.
 
 ```powershell
 .\setup.ps1

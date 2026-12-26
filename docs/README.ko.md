@@ -2,9 +2,9 @@
 
 [English](../README.md) · Windows x64 · Vulkan Forward+ · SDR · PowerShell 7
 
-Likha용 실험적 Vulkan 패치입니다. 엔진을 다시 빌드하지 않고 FSR 3.1 업스케일링과 프레임 생성을 따로 선택할 수 있습니다.
+Likha용 실험적 Vulkan 패치입니다. FSR 3.1 업스케일링과 프레임 생성을 각각 활성화할 수 있습니다. 엔진을 다시 빌드할 필요는 없습니다.
 
-루트에서 PowerShell로 설치한 후 하나를 실행합니다. 순서대로 기본, 업스케일링, 프레임 생성, 둘 다입니다. Esc로 종료합니다.
+프로젝트 루트에서 PowerShell을 여세요. 설치를 실행하세요. 기본, 업스케일링, 프레임 생성, 두 기능 모두 중 하나를 선택하세요. 종료하려면 Esc를 누르세요.
 
 ```powershell
 .\setup.ps1

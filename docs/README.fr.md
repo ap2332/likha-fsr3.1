@@ -2,9 +2,9 @@
 
 [English](../README.md) · Windows x64 · Vulkan Forward+ · SDR · PowerShell 7
 
-Correctif Vulkan expérimental pour Likha. La mise à l’échelle FSR 3.1 et la génération d’images sont indépendantes, sans recompilation du moteur.
+Ce correctif Vulkan expérimental pour Likha permet d’activer séparément la mise à l’échelle FSR 3.1 et la génération d’images. Il ne nécessite pas de recompiler le moteur.
 
-Dans PowerShell à la racine, installez puis choisissez un mode. Dans l’ordre, natif, mise à l’échelle, génération, puis les deux. Échap pour quitter.
+Ouvrez PowerShell à la racine du projet. Exécutez l’installation. Choisissez un seul mode : natif, mise à l’échelle, génération d’images ou les deux. Appuyez sur Échap pour quitter.
 
 ```powershell
 .\setup.ps1

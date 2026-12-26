@@ -2,9 +2,9 @@
 
 [English](../README.md) · Windows x64 · Vulkan Forward+ · SDR · PowerShell 7
 
-Experimenteller Vulkan-Patch für Likha. FSR 3.1 Upscaling und Frame Generation sind ohne Neukompilierung getrennt wählbar.
+Experimenteller Vulkan-Patch für Likha. FSR 3.1 Upscaling und Frame Generation lassen sich unabhängig aktivieren. Der Engine-Neubau entfällt.
 
-In PowerShell im Projektordner installieren und einen Modus wählen. Reihenfolge ist nativ, Upscaling, Frame Generation, beides. Esc zum Beenden.
+Öffne PowerShell im Projektstammordner. Führe die Einrichtung aus. Wähle genau einen Startmodus: nativ, Upscaling, Frame Generation oder beides. Drücke Esc zum Beenden.
 
 ```powershell
 .\setup.ps1

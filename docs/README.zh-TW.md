@@ -2,9 +2,9 @@
 
 [English](../README.md) · Windows x64 · Vulkan Forward+ · SDR · PowerShell 7
 
-Likha 的實驗性 Vulkan 補丁。FSR 3.1 升頻與補幀可各自啟用，無須重編引擎。
+這是適用於 Likha 的實驗性 Vulkan 補丁。FSR 3.1 升頻與補幀可獨立啟用，無須重新編譯引擎。
 
-在專案根目錄開啟 PowerShell，執行安裝後擇一啟動。依序為原生、升頻、補幀、兩者同開。按 Esc 離開。
+在專案根目錄開啟 PowerShell。執行安裝。僅選擇一種啟動模式，依序為原生、升頻、補幀及兩者並用。按 Esc 離開。
 
 ```powershell
 .\setup.ps1
